@@ -1,1 +1,1 @@
-A quick description of this project can be found on [my blog](http://blog.aureliocolosimo.it/it/posts/fatfs-bare-metal-porting-to-stm32f4xx/)
+A quick description of this project can be found on [my blog](https://blog.aureliocolosimo.it/it/posts/fatfs-bare-metal-porting-to-stm32f4xx/)
